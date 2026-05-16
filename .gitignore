@@ -1,0 +1,8 @@
+.mp3
+.vscode
+.ipynb_checkpoints
+__pycache__
+.mp4
+.joblib
+audios
+videos
